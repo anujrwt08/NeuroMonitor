@@ -6,6 +6,9 @@ Originally prototyped in Google Stitch, this application implements a strict "Hi
 
 ---
 
+
+
+
 ## 🌟 Key Features
 
 *   **Live EEG Stream Monitoring:** Real-time data visualization of patient brainwaves using low-latency SVG charting. Tracks Alpha, Beta, and Theta rhythms.
@@ -16,7 +19,19 @@ Originally prototyped in Google Stitch, this application implements a strict "Hi
 
 ---
 
-## 📱 Screens & Application Flow
+
+## 📱 App Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3874b4bc-7787-458d-9569-0a7d08011bc2" width="19%" />
+  <img src="https://github.com/user-attachments/assets/67d5cad9-a1d3-42e1-9183-0240886b564f" width="19%" />
+  <img src="https://github.com/user-attachments/assets/f705ed7b-5469-452a-bbdd-9b01984a6d91" width="19%" />
+  <img src="https://github.com/user-attachments/assets/c73c9fe3-5f3f-472c-9efb-f95eee8d823b" width="19%" />
+  <img src="https://github.com/user-attachments/assets/0777d813-ce0e-4655-851d-c47f53d69ed7" width="19%" />
+</p>
+
+
+## 📱 Application Flow
 
 1. **Dashboard Home:** The active vitals hub. Shows the 15% Seizure Risk probability gauge, real-time EEG waves (Channel A1), Battery Status of the attached monitors, and active vital signs (SpO2, Body Temp, Heart Rate).
 2. **Emergency Alert:** Focuses completely on clinical action. Displays patient information alongside emergency protocols for the clinical team to follow during intense seizure propagation.
@@ -91,12 +106,4 @@ Once Gradle has completed the build, the final `.apk` file will be exported deep
 
 Transfer this file directly to your phone via USB or cloud drive, open it, and install! *(By default, Expo configures Gradle to sign this file with a local `debug.keystore` which makes it perfectly safe and installable for manual side-loading).*
 
----
 
-## 🎨 Design Philosophy
-
-We utilized a dual-typeface system to distinguish between **Identity** and **Information**:
-*   **Manrope:** Used for Display & Headlines. It delivers a modern, premium, geometric feel for an authoritative voice.
-*   **Inter:** Used for Body & Data. Engineered for high legibility at small sizes. All real-time vitals and notes must use Inter to ensure zero ambiguity in high-stress environments.
-
-We strictly avoid 1px solid borders. Boundaries are defined through background color shifts (`surface_container_low` vs `surface_container_lowest`) to mimic the physical stacking of medical charts.
