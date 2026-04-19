@@ -1,4 +1,14 @@
-# 🧠 NeuroMonitor: Clinical EEG Dashboard
+<h1 align="center">🧠 NeuroMonitor</h1>
+
+<p align="center">
+Clinical EEG Monitoring & Real-Time Seizure Detection 
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React%20Native-Expo-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Platform-Android-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
+</p>
 
 **NeuroMonitor** is a high-fidelity, React Native-based clinical application designed to monitor live Electroencephalogram (EEG) streams, track real-time patient vitals, and automatically alert medical personnel of potential seizure risks.
 
